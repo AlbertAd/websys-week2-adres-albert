@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+
+<style>
+
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f4f6f8;
+        color: #333;
+    }
+
+    header {
+        background-color: #4c5eaf;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        background-color: #333;
+        padding: 10px;
+    }
+
+    nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+    }
+
+    nav ul li {
+        display: inline;
+        margin: 0 15px;
+    }
+
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav ul li a:hover {
+        color: #ff0e42;
+    }
+
+    section {
+        padding: 20px;
+        margin: 20px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        color: #3a3f3a;
+    }
+
+    img.profile {
+        display: block;
+        margin: 10px auto;
+        border-radius: 50%;
+        border: 4px solid #ff0e42;
+        width: 150px;
+    }
+
+  
+    #favorites ol li {
+        margin-bottom: 10px;
+        vertical-align: middle;
+    }
+
+    #favorites ol li img {
+        width: 20px;
+        height: 20px;
+        margin-right: 8px;
+        vertical-align: middle;
+    }
+
+    footer {
+        text-align: center;
+        background-color: #333;
+        color: white;
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    @media (max-width: 600px) {
+        nav ul li {
+            display: block;
+            margin: 10px 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ALBERT ADRES</h1>
+    <p>BS Information Technology - MWA</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#favorites">Favorites</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <img src="profile.jpg" alt="My Photo" class="profile">
+    <p>
+        Hello! My name is Albert Adres and I am currently studying Bachelor of Science in Information Technology. 
+        I enjoy learning about computers, programming, and web development. Technology has always interested me, 
+        and I am excited to continue developing my skills in this field.
+    </p>
+</section>
+
+<section id="hobbies">
+    <h2>My Hobbies</h2>
+    <ul>
+        <li>Gaming</li>
+        <li>Watching movies</li>
+        <li>Travel</li>
+        <li>Listening to music</li>
+    </ul>
+</section>
+
+<section id="favorites">
+    <h2>Favorite Websites</h2>
+
+    <ol>
+        <li>
+            <img src="facebook.png" alt="Facebook">
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+        </li>
+        <li>
+            <img src="instagram.png" alt="Instagram">
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+        </li>
+        <li>
+            <img src="youtube.png" alt="YouTube">
+            <a href="https://www.youtube.com" target="_blank">YouTube</a>
+        </li>
+    </ol>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: aladres@gmail.com</p>
+    <p>Phone: 09559425655</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Albert Adres</p>
+</footer>
+
+</body>
+</html>
